@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Test your NFL history knowledge by answering five trivia questions in a form, and enter the TouchdownTimeline.com gift card drawing.">
+  <meta name="keywords" content="NFL trivia, football quiz, NFL history quiz, Super Bowl trivia, gift card drawing">
+  <meta name="author" content="Ryan Stewart">
+  <title>Trivia Quiz :: TouchdownTimeline.com</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&amp;family=Oswald:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="wrapper">
+  <header>
+    <a href="index.html"><img src="logo.jpg" alt="TouchdownTimeline.com logo" width="230"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="league-history.html">League History</a></li>
+        <li><a href="super-bowl.html">Super Bowl</a></li>
+        <li><a href="hall-of-fame.html">Hall of Fame</a></li>
+        <li><a href="records-stats.html">Records &amp; Stats</a></li>
+        <li><a href="trivia-quiz.html" class="current">Trivia Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="pagehero">
+    <p class="eyebrow">Test Your Knowledge</p>
+    <h1>NFL History Trivia</h1>
+    <p>Answer five questions to enter our gift card drawing.</p>
+  </div>
+
+  <main>
+    <figure class="photo">
+      <img src="trivia-graphic.jpg" alt="Graphic that reads How Well Do You Know the NFL with five questions and one gift card drawing">
+      <figcaption>Ready to test your football knowledge? Type your answers to five questions in the form below to enter the gift card drawing.</figcaption>
+    </figure>
+
+    <section id="drawing">
+      <h2>Enter the Gift Card Drawing</h2>
+      <p class="intro">Answer five NFL history questions by typing your answers in the form below, then submit it to enter our gift card drawing. Every answer can be found somewhere on this site. This is a class project, so the form does not send your information anywhere.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>About You</legend>
+
+          <div class="form-row">
+            <label for="fullname">Name</label>
+            <input type="text" id="fullname" name="fullname" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-row">
+            <label for="team">Favorite Team</label>
+            <input type="text" id="team" name="team" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Trivia Questions</legend>
+
+          <div class="form-row">
+            <label for="trivia1">1. In what Ohio city was the league that became the NFL founded in 1920?</label>
+            <input type="text" id="trivia1" name="trivia1" required>
+          </div>
+
+          <div class="form-row">
+            <label for="trivia2">2. Which team won the first Super Bowl in 1967?</label>
+            <input type="text" id="trivia2" name="trivia2" required>
+          </div>
+
+          <div class="form-row">
+            <label for="trivia3">3. Which Hall of Fame wide receiver holds the NFL record for career receiving yards?</label>
+            <input type="text" id="trivia3" name="trivia3" required>
+          </div>
+
+          <div class="form-row">
+            <label for="trivia4">4. Which Cleveland Browns player broke the single-season sack record in 2025?</label>
+            <input type="text" id="trivia4" name="trivia4" required>
+          </div>
+
+          <div class="form-row">
+            <label for="trivia5">5. Which Giants receiver made the famous &ldquo;Helmet Catch&rdquo; in Super Bowl XLII?</label>
+            <input type="text" id="trivia5" name="trivia5" required>
+          </div>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="comments">Comments</label>
+          <textarea id="comments" name="comments" rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="button">Submit</button>
+      </form>
+    </section>
+
+    <div class="tiles">
+      <a href="league-history.html">League History</a>
+      <a href="super-bowl.html">Super Bowl</a>
+      <a href="hall-of-fame.html">Hall of Fame</a>
+      <a href="records-stats.html">Records &amp; Stats</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TouchdownTimeline.com &bull; Ryan Stewart &bull; <a href="mailto:Rmstew10@asu.edu">Rmstew10@asu.edu</a></p>
+  </footer>
+</div>
+</body>
+</html>
